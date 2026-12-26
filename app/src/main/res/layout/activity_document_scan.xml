@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FBFA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Back Button -->
+        <TextView
+            android:id="@+id/btnBackScan"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_back_button"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#00695C"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- Page Title -->
+        <TextView
+            android:id="@+id/txtDocumentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Upload Medical Documents"
+            android:textColor="#163B37"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/txtDocumentSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Upload prescriptions, laboratory reports, discharge summaries and investigation scans."
+            android:textColor="#607D7A"
+            android:textSize="15sp"
+            android:lineSpacingExtra="3dp" />
+
+        <!-- Patient Information Card -->
+        <LinearLayout
+            android:id="@+id/patientDocumentCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#E6F4F1"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtDocumentPatientName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Patient"
+                android:textColor="#163B37"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtDocumentPatientId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Patient ID: Not available"
+                android:textColor="#52736E"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Document Type Heading -->
+        <TextView
+            android:id="@+id/txtDocumentTypeHeading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Document Type"
+            android:textColor="#163B37"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Document Type Options -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Prescription -->
+                <TextView
+                    android:id="@+id/btnTypePrescription"
+                    android:layout_width="145dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/bg_document_option"
+                    android:gravity="center"
+                    android:text="Prescription"
+                    android:textColor="#00695C"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Laboratory Report -->
+                <TextView
+                    android:id="@+id/btnTypeLaboratory"
+                    android:layout_width="145dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/bg_document_option"
+                    android:gravity="center"
+                    android:text="Laboratory Report"
+                    android:textColor="#00695C"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Discharge Summary -->
+                <TextView
+                    android:id="@+id/btnTypeDischarge"
+                    android:layout_width="145dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/bg_document_option"
+                    android:gravity="center"
+                    android:text="Discharge Summary"
+                    android:textColor="#00695C"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Investigation -->
+                <TextView
+                    android:id="@+id/btnTypeInvestigation"
+                    android:layout_width="145dp"
+                    android:layout_height="54dp"
+                    android:background="@drawable/bg_document_option"
+                    android:gravity="center"
+                    android:text="Scan / Investigation"
+                    android:textColor="#00695C"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <!-- Upload Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="horizontal">
+
+            <!-- Take Photo -->
+            <TextView
+                android:id="@+id/btnTakePhoto"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_primary_button"
+                android:gravity="center"
+                android:text="📷  Take Photo"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Upload File -->
+            <TextView
+                android:id="@+id/btnUploadFile"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_secondary_button"
+                android:gravity="center"
+                android:text="📁  Upload File"
+                android:textColor="#00695C"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Selected File Card -->
+        <LinearLayout
+            android:id="@+id/selectedFileCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txtSelectedFileTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selected Document"
+                android:textColor="#163B37"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSelectedFileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:ellipsize="middle"
+                android:maxLines="2"
+                android:text="No file selected"
+                android:textColor="#607D7A"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Uploaded Files Heading -->
+        <TextView
+            android:id="@+id/txtUploadedHeading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Uploaded Files"
+            android:textColor="#163B37"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Uploaded Files Container -->
+        <LinearLayout
+            android:id="@+id/uploadedFilesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtNoUploadedFiles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:gravity="center"
+                android:padding="22dp"
+                android:text="No documents uploaded yet."
+                android:textColor="#78908D"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Process OCR Button -->
+        <TextView
+            android:id="@+id/btnProcessOcr"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_primary_button"
+            android:gravity="center"
+            android:text="🔍  Process OCR &amp; View Extracted Data"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Privacy Note -->
+        <TextView
+            android:id="@+id/txtDocumentPrivacy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="🔒  Medical documents are securely handled."
+            android:textColor="#78908D"
+            android:textSize="12sp"
+            android:paddingBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

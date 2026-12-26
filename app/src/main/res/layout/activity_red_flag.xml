@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B71C1C"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="42dp"
+        android:paddingBottom="35dp">
+
+        <!-- Warning Icon -->
+
+        <TextView
+            android:layout_width="92dp"
+            android:layout_height="92dp"
+            android:background="@drawable/bg_red_warning_icon"
+            android:gravity="center"
+            android:text="!"
+            android:textColor="#B71C1C"
+            android:textSize="52sp"
+            android:textStyle="bold" />
+
+        <!-- Priority -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_red_priority"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="TRIAGE PRIORITY: LEVEL 1"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <!-- Main Heading -->
+
+        <TextView
+            android:id="@+id/txtRedFlagTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Please wait — immediate attention may be required"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Description -->
+
+        <TextView
+            android:id="@+id/txtRedFlagDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="Some of your reported symptoms may require prompt evaluation by the medical team."
+            android:textColor="#FCEAEA"
+            android:textSize="13sp" />
+
+        <!-- Detected Symptoms Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_red_warning_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠ Warning signs detected"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtRedFlagReasons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#FFF5F5"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <!-- Safety Notice -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_red_safety_card"
+            android:orientation="horizontal"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:text="!"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:lineSpacingExtra="3dp"
+                android:text="This is a clinical triage safety alert, not an autonomous medical diagnosis. Please stay seated near the kiosk and alert the medical staff."
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Alert Staff Button -->
+
+        <TextView
+            android:id="@+id/btnAlertStaff"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_red_alert_button"
+            android:gravity="center"
+            android:text="🚨  Alert Triage Staff Immediately"
+            android:textColor="#B71C1C"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Review Button -->
+
+        <TextView
+            android:id="@+id/btnContinueReview"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_red_outline_button"
+            android:gravity="center"
+            android:text="Continue to Review Summary  →"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/medikiosk_teal_dark"
+    tools:context=".MainActivity">
+
+    <!-- Decorative background circles -->
+    <View
+        android:layout_width="420dp"
+        android:layout_height="420dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="-220dp"
+        android:layout_marginBottom="-180dp"
+        android:background="@drawable/bg_circle_light"
+        android:alpha="0.12" />
+
+    <View
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="-170dp"
+        android:layout_marginEnd="-170dp"
+        android:background="@drawable/bg_circle_light"
+        android:alpha="0.08" />
+
+    <LinearLayout
+        android:id="@+id/splashContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="40dp">
+
+        <!-- Medical Logo -->
+        <FrameLayout
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:background="@drawable/bg_logo">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="+"
+                android:textColor="@color/medikiosk_teal_dark"
+                android:textSize="54sp"
+                android:textStyle="bold"
+                android:fontFamily="sans" />
+
+        </FrameLayout>
+
+        <!-- App Name -->
+        <TextView
+            android:id="@+id/txtAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="MediKiosk"
+            android:textColor="@color/medikiosk_white"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:fontFamily="sans"
+            android:letterSpacing="0.01" />
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="AI-Powered Patient Case Taking"
+            android:textColor="@color/medikiosk_white"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_tagline"
+            android:gravity="center" />
+
+        <!-- Loading Indicator -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="95dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/medikiosk_white" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="SIH2024 • ABDM Ready"
+            android:textColor="@color/medikiosk_light_text"
+            android:textSize="11sp"
+            android:alpha="0.9"
+            android:fontFamily="sans" />
+
+    </LinearLayout>
+
+</FrameLayout>

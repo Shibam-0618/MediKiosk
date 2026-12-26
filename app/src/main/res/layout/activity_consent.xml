@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FBFA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btnBackConsent"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_back_button"
+                android:gravity="center"
+                android:text="‹"
+                android:textColor="#00695C"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="MediKiosk"
+                android:textColor="#00695C"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="3/5"
+                android:textColor="#607D7A"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+        <!-- Progress -->
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="7dp"
+            android:layout_marginTop="12dp"
+            android:progress="60"
+            android:max="100"
+            android:progressTint="#00796B"
+            android:backgroundTint="#DDECEA"
+            style="?android:attr/progressBarStyleHorizontal" />
+
+
+        <!-- Shield Icon -->
+        <TextView
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/bg_language_icon"
+            android:gravity="center"
+            android:text="🛡"
+            android:textSize="38sp" />
+
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Your privacy matters"
+            android:textColor="#163B37"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="Before we begin, please review how your information will be used."
+            android:textColor="#607D7A"
+            android:textSize="15sp" />
+
+
+        <!-- Privacy Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_feature_container"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How your information is used"
+                android:textColor="#16433E"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:lineSpacingExtra="5dp"
+                android:text="• Your responses are used to prepare your medical history for the healthcare team.&#10;&#10;• Medical documents you provide may be digitized and organized for your consultation.&#10;&#10;• Your information is handled securely and only used for healthcare-related purposes."
+                android:textColor="#526B68"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+
+        <!-- Listen Consent -->
+        <TextView
+            android:id="@+id/btnListenConsent"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_secondary_button"
+            android:gravity="center"
+            android:text="🔊  Listen to consent information"
+            android:textColor="#00695C"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+
+        <!-- Consent Checkbox -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <CheckBox
+                android:id="@+id/checkboxConsent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#00796B" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:lineSpacingExtra="3dp"
+                android:text="I consent to MediKiosk collecting and processing the information I provide for my healthcare consultation."
+                android:textColor="#304A47"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+
+        <!-- Important Notice -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="You can ask a staff member for help at any time."
+            android:textColor="#78908D"
+            android:textSize="13sp" />
+
+
+        <!-- Continue -->
+        <TextView
+            android:id="@+id/btnContinueConsent"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_primary_button"
+            android:gravity="center"
+            android:text="I Agree &amp; Continue  →"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

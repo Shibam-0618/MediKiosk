@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="medikiosk_teal_dark">#004D40</color>
+    <color name="medikiosk_teal">#00796B</color>
+    <color name="medikiosk_teal_light">#26A69A</color>
+    <color name="medikiosk_white">#FFFFFF</color>
+    <color name="medikiosk_light_text">#D7F3EF</color>
+
+</resources>

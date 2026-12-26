@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166029966482",
+    "project_id": "medikiosk-84fda",
+    "storage_bucket": "medikiosk-84fda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166029966482:android:db3a9143470a043edcfa4b",
+        "android_client_info": {
+          "package_name": "com.Aarogya.medikiosk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCivPUKjS-UoEKN_y4B42mTbT9DH-V8CUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

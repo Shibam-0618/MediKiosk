@@ -1,0 +1,33 @@
+
+[
+  {
+    "id": "DOC001",
+    "name": "Dr. Amit Sharma",
+    "specialization": "Cardiology",
+    "hospital": "MediKiosk Demo Hospital",
+    "experience": "10 years",
+    "qualification": "MBBS, MD",
+    "email": "amit.demo@example.test",
+    "demo": true
+  },
+  {
+    "id": "DOC002",
+    "name": "Dr. Priya Sen",
+    "specialization": "Dermatology",
+    "hospital": "MediKiosk Demo Hospital",
+    "experience": "7 years",
+    "qualification": "MBBS, MD",
+    "email": "priya.demo@example.test",
+    "demo": true
+  },
+  {
+    "id": "DOC003",
+    "name": "Dr. Rahul Das",
+    "specialization": "General Medicine",
+    "hospital": "MediKiosk Demo Hospital",
+    "experience": "8 years",
+    "qualification": "MBBS, MD",
+    "email": "rahul.demo@example.test",
+    "demo": true
+  }
+]
