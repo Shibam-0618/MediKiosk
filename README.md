@@ -369,7 +369,7 @@ Interested in cybersecurity, software development, cloud technologies, and build
 ---
 
 <p align="center">
-  <b>🏥 MediKiosk — Making Healthcare Workflows More Organized & Accessible.</b>
+  <b>🏥 MediKiosk — Making Healthcare Workflows More Organized and Accessible.</b>
 </p>
 
 <p align="center">
